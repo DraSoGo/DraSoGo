@@ -39,6 +39,7 @@ I am passionate about Computer Engineering, IoT, Embedded Systems, AI, and Cyber
 * 🥈 **Silver Medal** - Innovedex Robotics Competition Thailand 2024
 * 🥉 **Bronze Medal** - PCSHS Science Symposium 2025
 * 🚀 **Qualified (Top 35 Teams)** - THE CubeSat Quest 2025 “Exploring the Beyond”
+* 💻 **7th Place** - Cyber Hero CTF 2026
 * 💻 **Participant** - 20th Thailand Olympiad in Informatics (TOI 20)
 * 💻 **Participant** - 21st Thailand Olympiad in Informatics (TOI 21)
 
