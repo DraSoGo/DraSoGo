@@ -44,6 +44,7 @@ I am passionate about Computer Engineering, IoT, Embedded Systems, AI, and Cyber
 * 💻 **Participant** - 21st Thailand Olympiad in Informatics (TOI 21)
 
 **Regional & Others**
+* 🥇 **Best Alpha Award (1st Place)** - KGI Algo Trading Bootcamp & Competition 2026
 * 🥇 **Winner (1st Place)** - Science and Technology Skills Competition Science Week 2023 RUTS
 * 🥇 **Winner (1st Place)** - Computer Programming Competition The 72nd Student Arts and Crafts Competition
 * 🥉 **2nd Runner-up** - Computer Project Competition: Software Category The 72nd Student Arts and Crafts Competition
